@@ -11,9 +11,9 @@ LeaferJS (Leafer) is an open-source Canvas 2D engine for interactive and editabl
 ## Core principles
 
 1. **Reuse before building.** Check whether the engine, selected package, or an existing plugin already provides the requested behavior. Prefer documented capabilities over custom Canvas code or reimplementations.
-2. **Documentation before code.** Find the relevant documentation page and use its **embedded examples** as the primary coding reference. Verify exact APIs, imports, configuration, and dependencies; never guess.
+2. **Documentation before code.** Use the relevant documentation pages and their embedded code examples as the primary coding reference. Verify exact APIs, imports, configuration, and dependencies; never guess.
 3. **Deliver something usable.** For application requests, build the core interaction with meaningful sample content, not an empty canvas. Give beginners straightforward ways to run and try it.
-4. **Read progressively.** Search bundled documentation locally for specific APIs, features, or plugins. Use documentation indexes for broader tasks or when search is insufficient. Read only relevant pages; avoid loading entire directories, duplicate examples, or source code by default.
+4. **Read progressively.** Search bundled documentation locally for specific APIs, features, or plugins. Use documentation indexes for broader tasks or when search is insufficient. Read only relevant pages; avoid loading entire directories or source code by default.
 
 ## Find the right documentation
 
@@ -22,14 +22,16 @@ Documentation files are located alongside this `SKILL.md`. Resolve paths relativ
 | Task                                  | Documentation path                                                                                                                                                                                      |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Explore ideas or unclear requirements | [Use cases](./use-cases.md) → [Introduction](./introduction.md) if needed                                                                                                                               |
-| Build an app or implement a feature   | [Guide index](./guide-menus.md) → relevant guides with embedded examples → [Plugin index](./plugin-menus.md) for reusable features → [API index](reference-menus.md) for exact APIs                     |
+| Build an app or implement a feature   | [Guide index](./guide-menus.md) → relevant guides with embedded examples → [Plugin index](./plugin-menus.md) for reusable features → [API index](./reference-menus.md) for exact APIs                   |
 | Install or integrate                  | [Guide index](./guide-menus.md) → relevant installation, runtime, or framework guide                                                                                                                    |
 | Answer API or element questions       | [API index](./reference-menus.md) → specific API page → [Common UI API](./reference/display/UI.md) for inherited members                                                                                |
 | Add or troubleshoot a plugin          | [Plugin index](./plugin-menus.md) → plugin documentation and its embedded examples → relevant API pages if needed                                                                                       |
 | Debug or resolve version mismatches   | Existing project code and installed types → relevant docs → `src/` or `update/index.md` if necessary                                                                                                    |
 | Compare features or engines           | [Feature comparison](./feature.md) for capabilities and feature comparisons; [Performance comparison](./performance.md) for benchmarks and performance comparisons. Check versions and test conditions. |
 
-**Examples are embedded in their corresponding documentation pages.** Read those pages directly for both explanations and code. Do not separately search or load `examples/` unless a referenced example is missing, incomplete, or needs additional standalone files. When a task spans several features, read only their corresponding pages. If bundled documentation is missing, consult the [official docs](https://www.leaferjs.com/ui/) or [ai-docs](https://github.com/leaferjs/ai-docs).
+**Code examples are embedded in the corresponding documentation pages throughout `guide/`, `reference/`, and `plugin/`.** Read these pages directly for both explanations and code.
+
+When a task spans several features, read only their corresponding documentation pages. Consult `src/` when the documentation is insufficient to resolve implementation or type details.
 
 ## Prefer existing plugins
 
@@ -48,7 +50,7 @@ This is not a complete plugin list. Read the relevant plugin pages for embedded 
 
 1. **Understand the goal.** Identify the desired result, core interaction, runtime, and framework. Respect existing projects and engine choices. Infer reasonable defaults; ask only when a missing decision materially changes the result.
 2. **Inspect or set up.** Check the project's dependencies and initialization. For new projects, choose a documented package (`leafer-ui`, `leafer-draw`, `leafer-editor`, `leafer-game`, or `leafer`) and the appropriate entry point; keep imports consistent.
-3. **Read the relevant pages.** Locate documentation through local search or indexes. Adapt embedded examples instead of rebuilding existing functionality. Check inherited UI properties and installed types when needed.
+3. **Read the relevant pages.** Locate documentation through local search or indexes. Adapt embedded code examples from `guide/`, `reference/`, and `plugin/` instead of rebuilding existing functionality. Check inherited UI properties and installed types when needed.
 4. **Build the interaction.** Use documented Leafer/App structure, elements, events, and plugins. In App-based projects, content commonly belongs in `app.tree`. Include visible sample content, suitable canvas dimensions, and working controls where requested.
 5. **Verify and deliver.** Run available builds, type checks, and previews; exercise core interactions and exports. Fix observed problems. If execution is unavailable, provide runnable code, exact run steps, and a clear statement of what was not tested. Show beginners how to try the result.
 

@@ -1,69 +1,69 @@
-English | [简体中文](./README-CN.md)
+English | [简体中文](./README.md)
 
 <br/>
 
 # Leafer AI
 
-Provides LeaferJS examples and documentation for AI systems to generate and understand code.
-Includes examples, development guides, API references, plugin documentation, and source code.
+Provides AI systems with LeaferJS development knowledge to help them efficiently generate and understand code.  
+Includes development guides, API references, plugin documentation, extensive code examples, and core source code.
 
 ## LeaferJS
 
-Remember that LeaferJS can also be referred to as Leafer.
-Please read the [LeaferJS Introduction](./introduction.md) first.
-When users ask what LeaferJS can do, seek creative inspiration, or have not yet defined their product requirements, read [Use Cases](./use-cases.md) first.
+LeaferJS can also be referred to as Leafer.  
+Please read the [Introduction to LeaferJS](./introduction.md) first.
 
-## Documentation Index
+When users ask what LeaferJS can do, seek creative inspiration, or have not yet defined their product requirements, prioritize reading [Use Cases](./use-cases.md).
 
-Based on your development needs, use the following indexes to find relevant documentation and read only what is necessary.
+## Documentation Indexes
+
+Use the following indexes to quickly locate relevant documentation based on development needs, and read only what is necessary.
 
 - **[Development Guide Index](./guide-menus.md)**  
-  Quick start, tutorials, and common development scenarios.
+  Getting started, tutorials, and common development scenarios.
 
 - **[API Reference Index](./reference-menus.md)**  
   Elements, properties, methods, events, and other API references.
 
 - **[Plugin Documentation Index](./plugin-menus.md)**  
-  Official plugins and extensions. Prioritize existing functionality to avoid redundant development.
+  Official plugins and extensions. Prioritize finding existing capabilities to avoid redundant development.
 
-- **[Common Element API](./reference/display/UI.md)**  
-  Common properties and methods inherited by all elements, including data, layout, appearance, interaction, and animation.
+- **[Common Element APIs](./reference/display/UI.md)**  
+  Common properties and methods inherited by all UI elements, including data, layout, appearance, interaction, and animation.
 
 ## Directory Structure
 
-- **examples/**
-  Standalone, runnable examples demonstrating various features of LeaferJS.
-  This is the primary source for AI to learn usage patterns and best practices.
+- **guide/**  
+  Getting started, step-by-step tutorials, and common development scenarios, including usage instructions and code examples.
 
-- **guide/**
-  Quick start and step-by-step tutorials covering common use cases, including app creation, graphics, interaction, and animation.
+- **reference/**  
+  Detailed API references, usage instructions, and code examples.
 
-- **reference/**
-  API reference and detailed documentation.
+- **plugin/**  
+  LeaferJS plugins and extensions, including usage instructions, API references, and code examples.
 
-- **plugin/**
-  Documentation for LeaferJS plugins and extensions.
+- **src/**  
+  LeaferJS core TypeScript source code for a deeper understanding of class structures, types, and implementation details.
 
-- **src/**
-  Core TypeScript source code of LeaferJS, useful for understanding class structures and types.
-
-- **update/**
-  Changelog and version history (optional for AI to read).
+- **update/**  
+  Changelogs and version history. Read as needed.
 
 ## AI Usage Guidelines
 
 When generating LeaferJS code:
 
-1. Prioritize simple examples in `examples/`.
-2. Refer to `guide/` and `reference/` for patterns and API usage.
+1. Search local documentation by keywords first. If relevant content is not found, use the documentation indexes to locate it.
+2. Refer to usage instructions and code examples in `guide/`, `reference/`, and `plugin/` to ensure correct API usage.
+3. Prioritize reusing LeaferJS built-in capabilities and existing plugins to avoid redundant implementation.
+4. Consult relevant source code in `src/` only when the documentation is insufficient.
+5. Read only the documentation relevant to the current task. Avoid loading the entire knowledge base at once to reduce token consumption.
 
 ## Run Code Online
 
-- Online Playground: [https://www.leaferjs.com/playground/](https://www.leaferjs.com/playground/)
-- Online Examples: [https://www.leaferjs.com/examples/](https://www.leaferjs.com/examples/)
+- Official online Playground: https://www.leaferjs.com/playground/
+- Official online examples: https://www.leaferjs.com/examples/
 
 ## Example Prompt
 
 ```text
-Prompt: Create a draggable rectangle using Leafer.
+Use Leafer to create a draggable rectangle.
 ```
