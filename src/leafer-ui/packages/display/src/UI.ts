@@ -518,9 +518,9 @@ export class UI<TInputData = IUIInputData> extends Leaf<TInputData> implements I
     }
 
     public __drawPathByBox(drawer: IPathDrawer, boundsType: IBoundsType = 'box', ignoreCornerRadius?: boolean): void {
-        const { x, y, width, height } = this.__layout[(boundsType + 'Bounds') as 'boxBounds']
-        if (this.__.cornerRadius && !ignoreCornerRadius) {
-            const { cornerRadius } = this.__
+        const { x, y, width, height } = this.__layout[(boundsType + 'Bounds') as 'boxBounds'], data = this.__
+        if (data.cornerRadius && !ignoreCornerRadius) {
+            const { cornerRadius } = data
             drawer.roundRect(x, y, width, height, isNumber(cornerRadius) ? [cornerRadius] : cornerRadius) // 修复微信浏览器bug, 后续需进一步优化
         } else drawer.rect(x, y, width, height)
         drawer.closePath()

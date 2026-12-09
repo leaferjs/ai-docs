@@ -6,13 +6,11 @@
 
 轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎
 
-[让每个人都能用 AI 创造自己的专业图形软件](https://www.leaferjs.com/ui/blog/2026-11-02.html)
+[借助 AI Skills， 人人皆可创造](https://www.leaferjs.com/ai/)
 
 开源官网: [leaferjs.com](https://www.leaferjs.com)
 
 开源森林: [leafer.pro](https://www.leafer.pro)
-
-PxGrow: [pxgrow.com](https://www.pxgrow.com)
 
 **👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎**  
 **👉 可以做 “Figma 级编辑器” 的 Canvas 内核**
@@ -49,13 +47,13 @@ PxGrow: [pxgrow.com](https://www.pxgrow.com)
 - **🤖 语义化编辑：** 结构化场景树让 AI 能像操作 DOM 一样操控图形，构建真正的 AI 协同工作流。
 - **🛠️ 原生编辑器：** 内置 Editor 插件，让AI 生成的内容一键获得精准旋转、缩放、多选等工业级编辑能力。
 
-[Skills & Leafer AI 知识库](https://github.com/leaferjs/ai-docs) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+[Skills](https://www.leaferjs.com/ai/#start) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
 ## 🎨 应用场景
 
 LeaferJS 的极致性能与标准化能力，使其成为以下领域的理想底座：
 
-- 🤖 **AI 场景：** AI 无限画布、AI 设计工具、生成式 UI 交互。
+- 🤖 **AI 场景：** AI 视频创作画布(短剧、漫剧)、AI 无限画布、AI 设计工具、生成式 UI 交互。
 - 🛠️ **生产力工具：** 图形编辑器、在线设计平台（Figma/Canva 类）、电子白板、低代码引擎。
 - 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
 - 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
@@ -63,7 +61,7 @@ LeaferJS 的极致性能与标准化能力，使其成为以下领域的理想�
 
 ## 🔥 性能表现
 
-LeaferJS 将 Web 图形处理的“天花板”向上推举了约 10 倍。
+LeaferJS 将 Web 图形处理的“天花板”向上推举了约 10 倍，可瞬间创建百万级图形。
 
 | 测试项 (100万个可交互矩形) | 传统 Canvas 库          | **LeaferJS** | 提升             |
 | :------------------------- | :---------------------- | :----------- | :--------------- |
@@ -116,15 +114,13 @@ leafer.add(rect)
 
 [在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
-## 💼 商业支持与可持续性
+## 💼 企业级支持
 
 从“一个引擎”到“一个成熟产品”之间存在巨大的研发鸿沟。为了支持开源引擎的长久维护，并协助企业跨越复杂场景的开发瓶颈，我们构建了透明且健康的生态：
 
 - **LeaferJS 永久开源 (MIT)：** 核心功能和基础插件始终保持开源与自由，能够满足绝大多数项目需求，让开发者拥有安全、可控、可持续的技术选择，无需担心核心能力受到商业限制。
-- **[PxGrow](https://www.pxgrow.com/) 提供可选商业插件：** 专注于解决**工业级应用**中的复杂业务难题。包括专业编辑器套件与性能优化能力，帮助企业节省数月甚至数年的研发投入。
+- **[PxGrow](https://www.pxgrow.com/) 提供可选商业插件：** 专注于解决**工业级应用**中的复杂业务难题，包括专业设计编辑器套件与特殊场景下的高性能解决方案，帮助企业节省数月甚至数年的研发投入。
 - **良性循环与长期主义：** 开发者因开源受益，企业因商业能力提效，而商业支持又持续推动 LeaferJS 的发展与创新，形成开放、透明、可持续的发展循环。
-
-[需要专业技术支持？](https://www.pxgrow.com/#support)
 
 ## LeaferJS 仓库组成一览表
 
@@ -138,6 +134,7 @@ leafer.add(rect)
 | **test**      | 自动化测试仓库               | [GitHub](https://github.com/leaferjs/test)      |
 | **code**      | 示例代码仓库                 | [GitHub](https://github.com/leaferjs/code)      |
 | **docs**      | 在线文档仓库                 | [GitHub](https://github.com/leaferjs/docs)      |
+| **leafer-ai** | Skills 仓库                  | [GitHub](https://github.com/leaferjs/leafer-ai) |
 
 ## 🌟 五年打磨，初心不变
 
